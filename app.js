@@ -130,15 +130,15 @@ const CARDS = [
   { cat: 'crypto', icon: 'users', title: 'KOL 矩阵投放', sub: '多层级达人组合', keys: 'kol 矩阵 达人 投放 推特 达人号' },
 
   /* ========== X / 推特 ========== */
-  { cat: 'x', icon: 'x', title: '推特金标 · 30 天', sub: '官方金标认证', keys: '金标 推特 twitter x gold 30天 一个月' },
-  { cat: 'x', icon: 'x', title: '推特金标 · 60 天', sub: '官方金标认证', keys: '金标 推特 twitter x gold 60天 两个月' },
-  { cat: 'x', icon: 'x', title: '推特金标 · 90 天', sub: '官方金标认证', keys: '金标 推特 twitter x gold 90天 三个月' },
-  { cat: 'x', icon: 'x', title: '推特蓝 V 会员 · 1 个月', sub: 'Premium 蓝标 · 月度', keys: '蓝v 推特 twitter x premium 一个月 30天 会员' },
-  { cat: 'x', icon: 'x', title: '推特蓝 V 会员 · 1 年', sub: 'Premium 蓝标 · 包年', keys: '蓝v 推特 twitter x premium 包年 一年 年费 会员' },
+  { cat: 'x', icon: 'xgold', title: '推特金标 · 30 天', sub: '官方金标认证', keys: '金标 推特 twitter x gold 30天 一个月' },
+  { cat: 'x', icon: 'xgold', title: '推特金标 · 60 天', sub: '官方金标认证', keys: '金标 推特 twitter x gold 60天 两个月' },
+  { cat: 'x', icon: 'xgold', title: '推特金标 · 90 天', sub: '官方金标认证', keys: '金标 推特 twitter x gold 90天 三个月' },
+  { cat: 'x', icon: 'xverified', title: '推特蓝 V 会员 · 1 个月', sub: 'Premium 蓝标 · 月度', keys: '蓝v 推特 twitter x premium 一个月 30天 会员' },
+  { cat: 'x', icon: 'xverified', title: '推特蓝 V 会员 · 1 年', sub: 'Premium 蓝标 · 包年', keys: '蓝v 推特 twitter x premium 包年 一年 年费 会员' },
   { cat: 'x', icon: 'retweet', title: '大 V 推文转发', sub: '一键扩散曝光', keys: '大v 转发 推文 retweet 扩散' },
   { cat: 'x', icon: 'mic', title: 'Space 线上会议', sub: '语音 AMA 主持', keys: 'space 会议 ama 语音 主持 直播' },
   { cat: 'x', icon: 'users', title: '真人粉丝增长', sub: '真实账号涨粉', keys: '粉丝 增长 真人 follow 涨粉' },
-  { cat: 'x', icon: 'idcheck', title: '蓝 V 认证代办', sub: '资料包装全程跟', keys: '蓝v 认证 代办 资料 代办费' },
+  { cat: 'x', icon: 'xverified', title: '蓝 V 认证代办', sub: '资料包装全程跟', keys: '蓝v 认证 代办 资料 代办费' },
 
   /* ========== 全球社交账号 ========== */
   { cat: 'accounts', icon: 'telegram', title: '飞机号 · Telegram 成品号', sub: '海外环境注册 · 可保号', keys: '飞机号 飞机 telegram tg 成品号 账号' },
